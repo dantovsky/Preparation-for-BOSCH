@@ -18,6 +18,12 @@ export class Product {
       description: 'Monitor de 27 polegadas',
       price: 249.99,
     },
+    {
+      id: 3,
+      name: 'Teclado',
+      description: 'Teclado mecânico',
+      price: 79.99,
+    },
   ];
 
   getProducts(): Item[] {

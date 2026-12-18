@@ -1,1 +1,15 @@
-<p>This is my first modern Angular component!</p>
+<p>Hello works!</p>
+
+<h1>{{ title }}</h1>
+<button
+    [disabled]="isDisabled"
+    (click)="onClick()">Toggle</button>
+
+<h1>{{ count()  }}</h1>
+
+<div class="counters">
+    <button (click)="decreaseCounter()">-</button>
+    <button (click)="increaseCounter()">+</button>
+</div>
+
+<button (click)="resetCounter()">RESET</button>

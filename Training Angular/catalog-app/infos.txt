@@ -1,0 +1,41 @@
+10:36 18/12/2026
+
+# --- Treino de Angular | By Copilot
+
+App: Catalog App (Catálogo de Produtos)
+
+Objetivo: construir um catálogo de produtos em Angular, usando componentes standalone, templates, comunicação entre componentes, serviços, rotas, formulários e signals para estado e reatividade.
+
+Tópicos que vamos trabalhar: criação de componentes e layout da lista, uso de inputs e outputs para comunicação entre componentes, serviços para fornecer dados mockados, navegação entre lista e detalhes, formulários para criar e editar itens, filtragem e ordenação, e uso de signals, computed e effects para atualizar a interface de forma reativa.
+
+Extras: boas práticas de organização, uso opcional de Angular Material e um pequeno roadmap para evoluir depois para carrinho e e-commerce.
+
+
+Tópicos do mini curso:
+
+- Componentes standalone e layout da lista.
+- Comunicação com input e output.
+- Serviços para dados mockados.
+- Rotas entre lista e detalhes.
+- Formulários para criar e editar itens.
+- Filtragem e ordenação.
+- Signals, computed e effects para reatividade.
+- Extras opcionais com Angular
+- Integração opcional com Angular Material.
+- Organização de pastas e boas práticas.
+- Um pequeno roadmap para evoluir depois para carrinho e e-commerce.
+- Um bloco final de “Notas” para registrar dúvidas e aprendizados.
+
+# --- Fluxo de implementação
+
+0. Criação do projeto Angular.
+
+1. Primeiro, montar o serviço com dados mockados e definir o modelo do item.
+
+2. Depois, criar a lista e exibir os itens na interface.
+
+3. Em seguida, adicionar o detalhe e configurar a navegação por rotas.
+
+4. Depois, implementar o formulário para criar e editar itens, com validações.
+
+5. Por fim, incluir filtragem, ordenação e ajustes visuais finais.

@@ -1,1 +1,7 @@
-<p>product-list works!</p>
+<h2>Product Catalog</h2>
+
+@for (product of products; track product.id) {
+  <app-product-card [product]="product" />
+} @empty {
+  <p>No products available.</p>
+}

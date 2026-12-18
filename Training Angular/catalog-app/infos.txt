@@ -29,13 +29,20 @@ Tópicos do mini curso:
 # --- Fluxo de implementação
 
 0. Criação do projeto Angular.
-
 1. Primeiro, montar o serviço com dados mockados e definir o modelo do item.
-
 2. Depois, criar a lista e exibir os itens na interface.
-
 3. Em seguida, adicionar o detalhe e configurar a navegação por rotas.
-
 4. Depois, implementar o formulário para criar e editar itens, com validações.
-
 5. Por fim, incluir filtragem, ordenação e ajustes visuais finais.
+
+# --- Andamento do estudo
+
+✅ Criámos o projeto Angular com SCSS.
+✅ Definimos a interface Item.
+✅ Criámos o serviço com dados mockados.
+✅ Praticámos injeção de dependências.
+✅ Utilizámos @for e Signal Inputs.
+✅ Resolvemos a autenticação GitHub sem alterar as configurações da Bosch.
+✅ O git push já funciona normalmente!
+
+Na próxima sessão: continuamos com a comunicação entre componentes usando output().
